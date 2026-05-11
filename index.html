@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sistema de Cadastro de Provas</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <h1>Cadastro de Provas</h1>
+
+    <div id="cadastro">
+      <h2>Seu nome</h2>
+      <input
+        type="text"
+        id="nomeAluno"
+        placeholder="Digite seu nome completo"
+      />
+      <button onclick="entrar()">Entrar no Sistema</button>
+    </div>
+
+    <div id="sistema" class="hidden">
+      <h2 id="bemvindo"></h2>
+
+      <div class="formulario">
+        <h3>Agendar Nova Prova</h3>
+
+        <label for="materia">Matéria:</label>
+        <select id="materia">
+          <option value="Matemática">Matemática</option>
+          <option value="Português">Português</option>
+          <option value="Inglês">Inglês</option>
+          <option value="Ciências">Química</option>
+          <option value="História">História</option>
+          <option value="Geografia">Geografia</option>
+          <option value="Ciências">Biologia</option>
+          <option value="Ciências">Física</option>
+          <option value="Ciências">Literatura</option>
+          <option value="Ciências">Redação</option>
+          <option value="Ciências">Sociologia</option>
+          <option value="Ciências">Filosofia</option>
+          <option value="Ciências">Artes</option>
+        </select>
+
+        <label for="data">Data da Prova:</label>
+        <input type="date" id="data" />
+        <label for="conteudo">Conteúdo da Prova:</label>
+<textarea id="conteudo" placeholder="Ex: Frações, Equações de 1º grau, etc." rows="3"></textarea>
+
+        <button onclick="salvar()" class="btn-salvar">Salvar Prova</button>
+      </div>
+
+      <hr />
+
+      <h3>Lista de Provas Agendadas:</h3>
+      <ul id="lista"></ul>
+    </div>
+
+    <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-database-compat.js"></script>
+
+    <script src="firebase.js"></script>
+
+    <script src="main.js"></script>
+  </body>
+</html>
